@@ -9,7 +9,7 @@
       "description": "Classic with words on every toolbar button and only the everyday tools, so nothing is a puzzle. Switch to Classic for icons and the rest.",
       "license": "CC0-1.0",
       "path": "looks/layouts/beginner.json",
-      "sha256": "0d35d319749f938176484a4e28d98686b69130d16f6145cb69e44a41ac56f903"
+      "sha256": "68d0b2c97fc01072ce6dc9abe594d2d314e79eaebacedd6afcbefd06a39667b3"
     },
     {
       "id": "layout-big-controls",
@@ -19,7 +19,7 @@
       "description": "Larger text, sliders and targets: easier on touch screens and tired eyes.",
       "license": "CC0-1.0",
       "path": "looks/layouts/big-controls.json",
-      "sha256": "2d97053897ca1d06ca3ac6ded03bbbd7a8c669ac54ac5ef98494e6876befb6e0"
+      "sha256": "3ec3cf3c80d341edebbfc26af92630a63c069d73fd5702a809b9483e1af7061f"
     },
     {
       "id": "layout-black-and-white",
@@ -29,7 +29,7 @@
       "description": "For monochrome: the B&W switch and colour mix on top, then tone, contrast and the curve, with grain and vignette open below and split toning from the grading wheels.",
       "license": "CC0-1.0",
       "path": "looks/layouts/black-and-white.json",
-      "sha256": "95c9ad3dc5e0869776736c94987e1efe37a5cd9ca1d02f9286a50b0b8909216f"
+      "sha256": "a361922727ec4c961981057f8b4de512fccdef87af5dae3cbba5e638443f0e7b"
     },
     {
       "id": "layout-classic",
@@ -39,7 +39,7 @@
       "description": "Develop: Quick fixes (Auto edit, Auto tone and white balance, Level, lens fixes) and the Retouch tools (Select object, Remove object, AI Remove, Heal, Find dust, the AI masks) on the left above the presets and history; the Develop panels on the right in four tabs: Tone, Colour (grading wheels and mixer), Detail & lens, More.",
       "license": "CC0-1.0",
       "path": "looks/layouts/classic.json",
-      "sha256": "662a601664eacf2df89e59d3b5348c33deca60579af5a2e5a8e2ff9a18e75b49"
+      "sha256": "9dc552b9c17a136dd3e9cbf9650161614d1f4abbe18b2d50023714ac765b267f"
     },
     {
       "id": "layout-collage-prep",
@@ -49,7 +49,7 @@
       "description": "For getting a set of photos to match before the collage maker (C): presets and ratings on the left, the filmstrip on (copy one edit and paste it onto the rest in the library, G), quick tone and colour on the right, and Frame, crop and the collage button up front.",
       "license": "CC0-1.0",
       "path": "looks/layouts/collage-prep.json",
-      "sha256": "a9bde61ddc4b55aed55fdbde76860de8dcc488fe10c8cfce7b687d70c048b82f"
+      "sha256": "5047b35d65af60bfa7a977440aa7d0847d9e656a7bc2b3ad1866e87b6fb14ce7"
     },
     {
       "id": "layout-color-grading",
@@ -59,7 +59,7 @@
       "description": "Colour: big grading wheels on the left; on the right the colour mixer and curve open, and only Basic's colour (white balance, vibrance, saturation), with the light sliders left to Develop.",
       "license": "CC0-1.0",
       "path": "looks/layouts/color-grading.json",
-      "sha256": "6491a9daae3910e9a3bd6b4cd517dd28b5c12183ec0e6d4a1300749e3aba4a03"
+      "sha256": "cb90a58eee668a6999bfbab3ed2e63aa6de43170943e1dd9fe6f15eda0512865"
     },
     {
       "id": "layout-compact",
@@ -69,7 +69,7 @@
       "description": "One narrow column and smaller controls, for laptop screens.",
       "license": "CC0-1.0",
       "path": "looks/layouts/compact.json",
-      "sha256": "6c0c71806926934a89ae0b5fee9bce3521af48d0a24dd633d1c8aeb91bb13174"
+      "sha256": "1e62a44a16552e819a7da60fdd59af393fb34fa4ef4b7ba8ae4b4f03473b9395"
     },
     {
       "id": "layout-console",
@@ -79,7 +79,7 @@
       "description": "A wide mixing console: every main control is a knob, four to a row, so the whole edit fits on one screen.",
       "license": "CC0-1.0",
       "path": "looks/layouts/console.json",
-      "sha256": "3bdd203a5abac1a50d253be7aba19b571bf3176316841df4795366ad134ad204"
+      "sha256": "22b055daa9d014fc1a3257a008bfbcfd83a29288bfc5a50cab5254ec1e27c526"
     },
     {
       "id": "layout-film-lab",
@@ -89,7 +89,7 @@
       "description": "For scanned negatives and film looks: the negative conversion opens first, then tone, grain and vignette; the crop and white-balance tools sit up front.",
       "license": "CC0-1.0",
       "path": "looks/layouts/film-lab.json",
-      "sha256": "9d28d8f6dffd1f1ac44816b196d0a3a1715b37d23dbe3b880e46625601d7d1ab"
+      "sha256": "4c5440c587018b0070af7f51cb26d45f90bbfddb726449b1fb2784b14489ab68"
     },
     {
       "id": "layout-focus",
@@ -99,7 +99,7 @@
       "description": "The photo first: no left column, no filmstrip, a short toolbar and one slim column with the everyday panels on top.",
       "license": "CC0-1.0",
       "path": "looks/layouts/focus.json",
-      "sha256": "d185c84c5856b04970cf3cc07ca0d5cca2996839e6bca0f7cc59ebd341ec97f3"
+      "sha256": "e648fd5f20c5b33a1dcd7ced442d4be8d7ee160580bbfbe8d399f83e3f1dd1f8"
     },
     {
       "id": "layout-knob-desk",
@@ -109,7 +109,7 @@
       "description": "Everything in one right column: white balance and tone as a grid of knobs, presence as bars, then the usual panels.",
       "license": "CC0-1.0",
       "path": "looks/layouts/knob-desk.json",
-      "sha256": "0e554e797841c381b1da4a1e230c18fb640985d6846e5a93961c35c3817a7450"
+      "sha256": "b246febb41eebbd75cc720be1ccfbafcd1b3c28cb59d33a9536d328fb563abcd"
     },
     {
       "id": "layout-left-handed",
@@ -119,7 +119,7 @@
       "description": "Classic, mirrored: the Develop panels on the left, presets and history on the right.",
       "license": "CC0-1.0",
       "path": "looks/layouts/left-handed.json",
-      "sha256": "b209b0c0acfb77f480875868d602b9881aed79d23c749b74c95b1843a41cfd69"
+      "sha256": "0774d50eecf8f1a907bbb94c0281338c5d4f7035c71a44e7f5987dec713882b3"
     },
     {
       "id": "layout-minimalism",
@@ -129,7 +129,7 @@
       "description": "Only the photo, edge to edge: no menus, toolbar, status bar or filmstrip. Shortcuts all work. The panels slide in over the photo while the pointer is at the window's left or right edge (or with Ctrl+[ and Ctrl+]); the toolbar while it's at the top.",
       "license": "CC0-1.0",
       "path": "looks/layouts/minimalism.json",
-      "sha256": "721da08d38be2430b4f3315953933c22604dd1b16ebd4077a171a98259eb7967"
+      "sha256": "0c7cb47279ff5f1a4760b11eea9bc2278eb72a57a2808c4ea05c5b10db0f79bd"
     },
     {
       "id": "layout-retouch",
@@ -139,7 +139,7 @@
       "description": "Retouch: its own tools on the left (Remove object, AI Remove, Heal, Find dust, and the Subject, People, Background and Sky masks), with Detail open and Texture and Clarity as knobs for skin on the right.",
       "license": "CC0-1.0",
       "path": "looks/layouts/retouch.json",
-      "sha256": "45120a5fea98b344c870aa993e507e37feaf6423da9373f44a10c13c9ca6c8ec"
+      "sha256": "a6122d24ae828f0d693dd2d87b4db87b36ccfd74ae54479cf4533bd10e497b38"
     },
     {
       "id": "layout-studio",
@@ -149,7 +149,7 @@
       "description": "A mixing-desk feel: knobs for light, bars for presence and detail.",
       "license": "CC0-1.0",
       "path": "looks/layouts/studio.json",
-      "sha256": "50981ededfaa071c6767cbd712b16d7112c78e02ddfb338c1ee28237aec14bbf"
+      "sha256": "1323b40e1d86042bc546c3c67e8e40eb958cf0d5b24c007aaf3f96f15c0505d3"
     },
     {
       "id": "layout-two-benches",
@@ -159,7 +159,7 @@
       "description": "Light and geometry on the right, colour on the left: the curve and the grading wheels open side by side with Basic, for wide screens.",
       "license": "CC0-1.0",
       "path": "looks/layouts/two-benches.json",
-      "sha256": "d4e072ca4ecd9ff918980b293ed8056536c416727cf3cedaa5eb7d55ec527e22"
+      "sha256": "f56f226fbd6bf3ee141133c3374cb18c6db1c129b24e710d6479612df6f58152"
     },
     {
       "id": "layout-van-gogh",
@@ -169,7 +169,7 @@
       "description": "The photo gets the room: no left column, the filmstrip on, a toolbar of the tools you reach for while painting light (crop, masks, spots, before), and one column of panels in three tabs, Light, Colour and Finish, instead of a long stack.",
       "license": "CC0-1.0",
       "path": "looks/layouts/van-gogh.json",
-      "sha256": "4a469ac952fe9650d243ee22bdf241aa68f58c263fa26be71c487a3504a2687c"
+      "sha256": "f5e55102d2cf23e667e3aadf2c2ed21ef93d7a5952cf0a70aa05d45aa0d146eb"
     },
     {
       "id": "theme-cupertino-dark",
@@ -179,7 +179,7 @@
       "description": "Graphite windows, soft white text and the dark-mode system blue, in the style of Apple's macOS design guidelines. macOS is a trademark of Apple Inc.; not affiliated with or endorsed by Apple.",
       "license": "CC0-1.0",
       "path": "looks/themes/cupertino-dark.json",
-      "sha256": "d4d3674a6f0306f39aa1a0fcdf1d4ad0278d6b30fb949b726511f1abec4de217"
+      "sha256": "0ae326d454ee8de5c253d2152e96a94f8358e355af28c35087db3a2d4caca6d0"
     },
     {
       "id": "theme-cupertino-light",
@@ -189,7 +189,7 @@
       "description": "Light grey windows, white controls and system blue, in the style of Apple's macOS design guidelines (its published system colours). macOS is a trademark of Apple Inc.; not affiliated with or endorsed by Apple.",
       "license": "CC0-1.0",
       "path": "looks/themes/cupertino-light.json",
-      "sha256": "dd29688d84ba617452047e0768f8d951756d8ea26fc95268fb1bd562240e5596"
+      "sha256": "d5cfd114fc06a2e85eff41e743114609d36e0777c7cc7e203420a5abb505a891"
     },
     {
       "id": "theme-dark",
@@ -199,7 +199,7 @@
       "description": "The default: dark grey panels with a warm accent.",
       "license": "CC0-1.0",
       "path": "looks/themes/dark.json",
-      "sha256": "f3b3b6d4e05e8286c7dbf2711b274406c7d61949262820346e7f1b75c2adf1ac"
+      "sha256": "adc76bfd6bd594077f3db4ff3de997d97806d76e4c9c833d864bb35b6b6e060a"
     },
     {
       "id": "theme-glass-dark",
@@ -209,7 +209,7 @@
       "description": "Smoked, see-through panels floating over a dim wash of colour, with rounded corners and soft shadows; the photo stays the brightest thing on screen. The blur needs a reasonably recent graphics driver to stay smooth.",
       "license": "CC0-1.0",
       "path": "looks/themes/glass-dark.json",
-      "sha256": "05ca95c6fb808d2c7433b061190044af84053756e9be7503450bf1e091e41b10"
+      "sha256": "13a47d738b9f937286dd997e7134e2cfc567437ee911583c21d092ec5dd5f67d"
     },
     {
       "id": "theme-glass-light",
@@ -219,7 +219,7 @@
       "description": "Frosted, see-through panels floating over a soft wash of colour, with rounded corners and gentle shadows. Light and airy; the blur needs a reasonably recent graphics driver to stay smooth.",
       "license": "CC0-1.0",
       "path": "looks/themes/glass-light.json",
-      "sha256": "b096e41ea1a000ef23c869d3f7363562cf0e172a28d08500752ca4510e3c2212"
+      "sha256": "36b2b825c35e35e47af701390549de6ebf3b4880870a9b7a7fee646601d8b00c"
     },
     {
       "id": "theme-graphite",
@@ -229,7 +229,7 @@
       "description": "A deep, slightly cool neutral with one teal accent; panels stand apart by a lighter step, not lines or glow, after the colour guide in the taste-skill design skills (Leonxlnx/taste-skill, MIT).",
       "license": "CC0-1.0",
       "path": "looks/themes/graphite.json",
-      "sha256": "d0d62e398a6ad89705e1f32c2c5f5d81e5323bf63146c10a39051b41c9802c73"
+      "sha256": "2ceb6b4eb1c7650e97189cf2e2102d3edcf7134097cf94b78fe4524671025fe9"
     },
     {
       "id": "theme-high-contrast",
@@ -239,7 +239,7 @@
       "description": "Black and white with a yellow accent, for low vision or bright rooms.",
       "license": "CC0-1.0",
       "path": "looks/themes/high-contrast.json",
-      "sha256": "1dd82a56b9eb66a5dc818a4d02e0e0cd470ce6e5d08f3cb7399de68e164175b6"
+      "sha256": "357e964c2d0d42064620a00a179bbb90fd1ea07df6585587adb2eb1aee4ce7f1"
     },
     {
       "id": "theme-light",
@@ -249,7 +249,7 @@
       "description": "Light grey panels with a warm accent.",
       "license": "CC0-1.0",
       "path": "looks/themes/light.json",
-      "sha256": "c72d99bab93bfd513257d16f9f5a563b21f703ccb251fa2fa3ecbe25afdc38da"
+      "sha256": "1b614883720ed3e08b27518145348333e9cfdaddd373ae1622982c6294975de1"
     },
     {
       "id": "theme-minimalism",
@@ -259,7 +259,7 @@
       "description": "Near-black around the photo so nothing competes with it; quiet greys and an off-white accent, no colour of its own.",
       "license": "CC0-1.0",
       "path": "looks/themes/minimalism.json",
-      "sha256": "1156d4de78fafb1e50254cbfe74ed95266a5fff741f92e829bb0e0c70e3e4baf"
+      "sha256": "a7c1af09e65c28daf19fbc540b61f1aa46022a2788001f0e7e23450d06876919"
     },
     {
       "id": "theme-neutral-grey",
@@ -269,7 +269,7 @@
       "description": "No tinted colours anywhere and a mid-grey viewer, for judging colour.",
       "license": "CC0-1.0",
       "path": "looks/themes/neutral-grey.json",
-      "sha256": "e8d387a48031355dea291ef70837a7479a0d9860fa9215f2a4859d0363a0f837"
+      "sha256": "3f94ce0c13aa35a214b60ff48eb78ee3631810a8c4e7fad5ca011a945fa6c411"
     },
     {
       "id": "theme-paper",
@@ -279,7 +279,7 @@
       "description": "A soft off-white theme with ink-blue accents and square corners.",
       "license": "CC0-1.0",
       "path": "looks/themes/paper.json",
-      "sha256": "62620e2b5f3d9277fbe7dedde1f8bb807064e04b4cdd62491396f99c047d2663"
+      "sha256": "a545583027d86a240a8f2bc3c48ada707fa98f136a95d23df01c9b8bd3b31b89"
     },
     {
       "id": "theme-sage-light",
@@ -289,7 +289,7 @@
       "description": "A light sage ground, grey-green and cool, with deep teal as the one accent: calm for long sessions without going grey.",
       "license": "CC0-1.0",
       "path": "looks/themes/sage-light.json",
-      "sha256": "da9792970a1b06de6750421e7f734718820d5aebaea6b155809a9edad5f1a022"
+      "sha256": "1477d675e4c84f7a4237b61bfa200379b66ee825caffc4d07d0490814867bd1e"
     },
     {
       "id": "theme-sage",
@@ -299,7 +299,7 @@
       "description": "Deep sage green instead of black: dark enough to judge a photo, softer on the eyes than grey, with a pale mint accent.",
       "license": "CC0-1.0",
       "path": "looks/themes/sage.json",
-      "sha256": "e5ccf7ef5dd17926ce0388c7f3fd469c4a35e9335a7c84a03e0aa377175cb663"
+      "sha256": "b16dec025b520436adb54b6b6a1dddc72e39d80cb5a5bf0ae2e2ab2a0b244a81"
     },
     {
       "id": "theme-stone",
@@ -309,7 +309,7 @@
       "description": "A low-chroma stone ground with deep green as the one accent and oxblood for warnings: warmth without beige, after the colour guide in the taste-skill design skills (Leonxlnx/taste-skill, MIT).",
       "license": "CC0-1.0",
       "path": "looks/themes/stone.json",
-      "sha256": "350e02bdee4cb2e2b8bacfc7bf20456f5e8960c57d1430385211f794fe02e756"
+      "sha256": "6c0511dd384c6aa64702e1b09f1616321829d88ab2906dc10b885c222ee99540"
     },
     {
       "id": "theme-swiss-print",
@@ -319,7 +319,7 @@
       "description": "Unbleached paper, carbon ink and one hazard red, with square corners: a Swiss industrial print look, after the brutalist guide in the taste-skill design skills (Leonxlnx/taste-skill, MIT).",
       "license": "CC0-1.0",
       "path": "looks/themes/swiss-print.json",
-      "sha256": "070106e9ae5d75f8208d9ee072b3b6ebc14112d50955b54b72e1ffac21712279"
+      "sha256": "eb9590597ccef0c07b50166649914f8dc97566c4a2b96c33e6cd564a40ad9d9d"
     },
     {
       "id": "theme-telemetry",
@@ -329,7 +329,7 @@
       "description": "A switched-off screen, white phosphor text and one hazard red, with square corners, after the brutalist guide's dark terminal mode in the taste-skill design skills (Leonxlnx/taste-skill, MIT).",
       "license": "CC0-1.0",
       "path": "looks/themes/telemetry.json",
-      "sha256": "da0231f817704e8de520357ae41e83323d72558813a06d546fae277b5bb91bdb"
+      "sha256": "f3095c082aaf6d701f527c6bb8ad7d1555a8486e859ae0fbaaab212fd6b9f606"
     },
     {
       "id": "theme-van-gogh",
@@ -339,7 +339,7 @@
       "description": "Night-sky blue panels, warm paper-white text and one chrome-yellow accent, with small corners on controls, rounder ones on dialogs, plain-case headers and no glow or glass: a painter's palette that keeps the photo the brightest thing on screen. Built from the anti-template advice of the unslop-anything skill (erkamyaman/unslop-anything, MIT).",
       "license": "CC0-1.0",
       "path": "looks/themes/van-gogh.json",
-      "sha256": "22c496a42731b987ed767a6542d23ae2d21fa9f8d215ee52cac7132288a8bc23"
+      "sha256": "e7a77cd6a7f192202fd19b75874d96b507bac4449ebe6fd7b11efff88ff9e3d5"
     },
     {
       "id": "theme-warm-dark",
@@ -349,7 +349,7 @@
       "description": "Dark, with warm browns and an amber accent.",
       "license": "CC0-1.0",
       "path": "looks/themes/warm-dark.json",
-      "sha256": "835000942d8d77f9bf384078541506f100ea2b7c07ccd5a89a862b2f07e98589"
+      "sha256": "f5fdb5d52e05313b3aacaad18b09e792d78391ddd63be5a5d74e93c5c9b058a0"
     },
     {
       "id": "border-polaroid",
@@ -359,7 +359,7 @@
       "description": "An off-white instant-photo frame, deep at the bottom for a caption.",
       "license": "CC0-1.0",
       "path": "borders/polaroid.json",
-      "sha256": "af4c1ef31c16c7f6e558e2a88aee4332631b9db2ab38fe4dca118a958a71f26c"
+      "sha256": "a263d93294db6f2caa4efbfdbb00999d4d68074251e32446487aee97efcb69b1"
     },
     {
       "id": "border-white-black-line",
@@ -369,7 +369,7 @@
       "description": "A white border with a thin black line around the photo.",
       "license": "CC0-1.0",
       "path": "borders/white-black-line.json",
-      "sha256": "f153509b798381318febdc55d69cec06be97493ade39654e95da38ac1712fb3b"
+      "sha256": "961b3b0f3c5a1f1da880282dceb46e13ade8d6dd3e6d540e1cde55b764c0d0dd"
     },
     {
       "id": "border-white",
@@ -379,7 +379,7 @@
       "description": "An even white border, 5% of the short edge.",
       "license": "CC0-1.0",
       "path": "borders/white.json",
-      "sha256": "6a95e41e40baf86990710eef05c3acbe624bf2396b678b6a2ceb46f58e45b27f"
+      "sha256": "4ccefbef71716e8323404e7caaf3734380854e20f8fbffd0fee77e9e149e9e5b"
     },
     {
       "id": "preset-acid",
@@ -390,7 +390,7 @@
       "description": "Psychedelic: every tone a different colour.",
       "license": "CC0-1.0",
       "path": "presets/acid.xmp",
-      "sha256": "bd64de853e2045ceda268a80302c44a8b798ed47ce24720cd3a4685159ce59d0"
+      "sha256": "48e1f000cfa677f6fecb6fe5cf9c52d01f9c9e3976196523ec7f1e86722bfdba"
     },
     {
       "id": "preset-airy",
@@ -401,7 +401,7 @@
       "description": "Light and clean: lifted shadows, cool whites.",
       "license": "CC0-1.0",
       "path": "presets/airy.xmp",
-      "sha256": "e1fb6f830351c6bae3772419d24ab0841bdbcf51a43e6a5fc3ee6d6b3a303a36"
+      "sha256": "c29fcfa8b69a827e9bfaa65b0ccf36b89c1992827f9a5cba21ac36a221425f53"
     },
     {
       "id": "preset-autumn-pop",
@@ -412,7 +412,7 @@
       "description": "Leaves glow: oranges, reds and yellows richer, leftover greens turned gold, a warm light.",
       "license": "CC0-1.0",
       "path": "presets/autumn-pop.xmp",
-      "sha256": "30fa147d103e7060a5c8ad0f8ada76a2bbb1c5c384a49e77a1d65b6bd04c9599"
+      "sha256": "2e49f55d1ee003fb82086dfda978e2d7353ab89782a507c1a9e88c54a6f24766"
     },
     {
       "id": "preset-blue-hour",
@@ -423,7 +423,7 @@
       "description": "Cool evening blues with warm lights kept glowing.",
       "license": "CC0-1.0",
       "path": "presets/blue-hour.xmp",
-      "sha256": "8b860455505ce4e51c19523ba0eb00f6c382d19dec0d65dd8da9ffd920ebf68f"
+      "sha256": "36bac80adc307dea0f4b0486e27b40b090da84ace07efc19392488b5e0cc0d0a"
     },
     {
       "id": "preset-bw-classic",
@@ -434,7 +434,7 @@
       "description": "Balanced black and white with good tonal range.",
       "license": "CC0-1.0",
       "path": "presets/bw-classic.xmp",
-      "sha256": "0ac43e1856d0ef04352ad9aca559174275a2886f6d59721cf77bf08806ff86a7"
+      "sha256": "3e8dbbddaa98dc9040ec9e3954411f7b3b9d0db047e11cf799ce1e940ce1d5f4"
     },
     {
       "id": "preset-bw-high-contrast",
@@ -445,7 +445,7 @@
       "description": "Deep blacks and bright whites, darkened skies.",
       "license": "CC0-1.0",
       "path": "presets/bw-high-contrast.xmp",
-      "sha256": "28b51f49bd79d27c845ccaaf29d2eae9ba9debaf122a2d4e1b95246be561fde1"
+      "sha256": "fc928a4b46d69204ba546dbf6c9ce9998fbd6072fba3c6da61d0fb6e1867daff"
     },
     {
       "id": "preset-bw-sepia",
@@ -456,7 +456,7 @@
       "description": "Warm-toned black and white.",
       "license": "CC0-1.0",
       "path": "presets/bw-sepia.xmp",
-      "sha256": "d50a53bc5e6afdd716ba2e1f87dee811588360781daffb17270cc7f06c8e9532"
+      "sha256": "a8a1a4c1f0b76849f1ff47a272636af9ad70d67e2dad5286a7a126ddd05a6000"
     },
     {
       "id": "preset-bw-soft",
@@ -467,7 +467,7 @@
       "description": "Gentle, matte black and white with grain.",
       "license": "CC0-1.0",
       "path": "presets/bw-soft.xmp",
-      "sha256": "4ddbea6a75589e1c55d38246e7ce2cdb2b366af76ae58276f5ccb452ac411991"
+      "sha256": "498b3f9bee6cbf6a7fc86eadd270a59e8d5fc195c5900a15934e62ddd15a99fa"
     },
     {
       "id": "preset-cartoon",
@@ -478,7 +478,7 @@
       "description": "Flat colours with ink lines.",
       "license": "CC0-1.0",
       "path": "presets/cartoon.xmp",
-      "sha256": "4e285eed69667c3fcd79b7893ec6ae74f987c65b1235e39560e6bbed0df13dc9"
+      "sha256": "40ebd119ed50bd084229fe9dd21655c11135930211df199aee0b98a7dea2eeaa"
     },
     {
       "id": "preset-cinematic",
@@ -489,7 +489,7 @@
       "description": "Teal shadows, warm skin and a soft film curve, like a movie still.",
       "license": "CC0-1.0",
       "path": "presets/cinematic.xmp",
-      "sha256": "32100dccbf9c97e3ce62bf55615d59d8befa2133f08a9a8197f3d5a730010653"
+      "sha256": "93096c9b069fffd1e1fb80a5244b4919496eca8422b2513142ec5d4e56a9066b"
     },
     {
       "id": "preset-clean-white",
@@ -500,7 +500,7 @@
       "description": "Neutral and crisp, for products and interiors.",
       "license": "CC0-1.0",
       "path": "presets/clean-white.xmp",
-      "sha256": "33acafe7c17a571889108a1ded91efa668dc810f9d2314ba277890670bceaa76"
+      "sha256": "0926c865edc4124a7ecd9c7fee5f73f6961e0a77bbff2ad79751a72096c426c2"
     },
     {
       "id": "preset-cloud",
@@ -511,7 +511,7 @@
       "description": "Soft pastels with low contrast.",
       "license": "CC0-1.0",
       "path": "presets/cloud.xmp",
-      "sha256": "1e8058b393bdee09e167dd4c11e8fdf0e9e893ae94903d4d694420ee16d6ee72"
+      "sha256": "af672f84c6d9344d324d78364693be2e7e155040d8401f95a3b914e85b9af8bc"
     },
     {
       "id": "preset-cool-film",
@@ -522,7 +522,7 @@
       "description": "Cool slide-film look with deep blues.",
       "license": "CC0-1.0",
       "path": "presets/cool-film.xmp",
-      "sha256": "3d24b7c8611980de022947b2f12167765f707aac315411e7f1f1fb73b416ab3b"
+      "sha256": "72618c25ad0bcd0605c41d77759a1f29bf9120a9288c97239e2b4edb60dd5ee1"
     },
     {
       "id": "preset-crisp-morning",
@@ -533,7 +533,7 @@
       "description": "Clean, bright and a little cool, with clear detail.",
       "license": "CC0-1.0",
       "path": "presets/crisp-morning.xmp",
-      "sha256": "c07be774b28d62d826c41b62d92dea018956d084f2e5f34d368a076e6ae7c7f1"
+      "sha256": "7e0c797a0d0d89916bf3840b4577fa27cca4400eeb7ab5dde090dab334b9b5f5"
     },
     {
       "id": "preset-cross-process",
@@ -544,7 +544,7 @@
       "description": "Slide film developed as a negative: blue shadows, yellow highlights, harsh contrast.",
       "license": "CC0-1.0",
       "path": "presets/cross-process.xmp",
-      "sha256": "47d0de7b2df0a8e9de26d28c6a9bce58b616908876b27d04859282e21c11779b"
+      "sha256": "22a646954a5e40c88125e14a99f1aa76276d3e4dd5e41d572556e9051713c9dc"
     },
     {
       "id": "preset-dark-city",
@@ -555,7 +555,7 @@
       "description": "Urban and cool: crushed shadows, teal and orange.",
       "license": "CC0-1.0",
       "path": "presets/dark-city.xmp",
-      "sha256": "58953a1af43a3adac57f16137c01784258aa44d77ca442cd80fcc90caa690355"
+      "sha256": "17f4fe3c428b8e03c3c6659da55188e5ed4db9022a1304923f44fe7c0cd3a8e0"
     },
     {
       "id": "preset-desert-dust",
@@ -566,7 +566,7 @@
       "description": "Warm, dusty and faded, like sun-bleached prints.",
       "license": "CC0-1.0",
       "path": "presets/desert-dust.xmp",
-      "sha256": "a23bf35bac97fab610002c704fa0811574c1f2cf99bb2371d4998574b68a3546"
+      "sha256": "25264c2e3d434a69f750d341079a74ab37a75f35c36a3083a1c91351c0133241"
     },
     {
       "id": "preset-dreamland",
@@ -577,7 +577,7 @@
       "description": "Soft, shifted colours that drift through the tones.",
       "license": "CC0-1.0",
       "path": "presets/dreamland.xmp",
-      "sha256": "b779fb722035c658c448d6763ca1b925b4e3d5c8f48230ee9e60187e08cb8938"
+      "sha256": "080c55d561942943ad04dda70e479bab5066af195a8346b21ccdba776d9fa4b3"
     },
     {
       "id": "preset-faded-print",
@@ -588,7 +588,7 @@
       "description": "Like an old print: lifted blacks, muted colour, warm cast.",
       "license": "CC0-1.0",
       "path": "presets/faded-print.xmp",
-      "sha256": "1fcc7d754cf9bd06d3f063105277984ddc6c47d5a4e8b279c484a671fa6e4e07"
+      "sha256": "8daf1e6f12d077a1d7c976ca327040bcee182004f48adc9ee2ec3929ef8fff47"
     },
     {
       "id": "preset-golden-hour",
@@ -599,7 +599,7 @@
       "description": "Warm highlights, soft contrast, glowing skin.",
       "license": "CC0-1.0",
       "path": "presets/golden-hour.xmp",
-      "sha256": "4690bb5c8f6d03c9dfa81f0696df1585a233ceba6186cfcf708c08d84a395ad5"
+      "sha256": "d8cfd262832ac533fbc8cbb4140b766cfe236464004a8a413e3fc47c51514371"
     },
     {
       "id": "preset-hologram",
@@ -610,7 +610,7 @@
       "description": "Rainbow foil over the photo, like a hologram sticker.",
       "license": "CC0-1.0",
       "path": "presets/hologram.xmp",
-      "sha256": "199bada205d4b8b7ee8949570c6eb734f5191e04d79a72659b622957def8e384"
+      "sha256": "d98a07e79ca7b7b6838fc9d17b7279cb97b63b6d5e19cea0f4515197928d2de8"
     },
     {
       "id": "preset-honey",
@@ -621,7 +621,7 @@
       "description": "Amber midtones and gentle fade.",
       "license": "CC0-1.0",
       "path": "presets/honey.xmp",
-      "sha256": "cee3cb75cf90a8ef322b42647b22cf2d11a1c9e6f1815ae20bce39ec90e97493"
+      "sha256": "a72cbd43dd8aa019dab85a672f60a723d40f2b46d877a4babe39cce5c728805e"
     },
     {
       "id": "preset-infrared",
@@ -632,7 +632,7 @@
       "description": "Surreal colour as on infrared film: green turns pink and red, the sky goes teal.",
       "license": "CC0-1.0",
       "path": "presets/infrared.xmp",
-      "sha256": "69af692ab08037f5a6f7f9a2b7b438aeb48b3a1bd0bfda940b8a05f2cdc934b8"
+      "sha256": "625d8c113c6b5fb90e84d634ef398ce125e8ba61b9914081f245aa37f5d4637d"
     },
     {
       "id": "preset-landscape-clarity",
@@ -643,7 +643,7 @@
       "description": "More depth and detail for scenery.",
       "license": "CC0-1.0",
       "path": "presets/landscape-clarity.xmp",
-      "sha256": "e4712af6f38fd1009458ee5fdc73ea9106bf0615b6810cb531a5edeb63f14c40"
+      "sha256": "c9a77f446e92bbcc221a5bdffe88fe90abd73f64c9ff812babfb291227ad7b48"
     },
     {
       "id": "preset-matte-portrait",
@@ -654,7 +654,7 @@
       "description": "Soft skin, lifted blacks and gentle warmth for portraits.",
       "license": "CC0-1.0",
       "path": "presets/matte-portrait.xmp",
-      "sha256": "ba2a537fe527dad4f4d1cd50d3300405900f3843bbaf82b22b246db2b35df5da"
+      "sha256": "c657b64fc6a899057e4c12bb69df4ce98bac5a7879a271acfb1919a95d988d35"
     },
     {
       "id": "preset-miniature",
@@ -665,7 +665,7 @@
       "description": "Tilt-shift: a sharp band and blur above and below, with bright toy colours, so a view from high up looks like a model.",
       "license": "CC0-1.0",
       "path": "presets/miniature.xmp",
-      "sha256": "806e16bf49ef67a3f3423e8e13daee9e378f400d74e3f10edf7579d9babdfb08"
+      "sha256": "a33c5c3968a8ea91f2349cd10a26c61b7a67cc737016bb1f758c0dbde211ea47"
     },
     {
       "id": "preset-moody-forest",
@@ -676,7 +676,7 @@
       "description": "Dark, desaturated greens and teal shadows.",
       "license": "CC0-1.0",
       "path": "presets/moody-forest.xmp",
-      "sha256": "d7b243aefcad4536c83b91f015d0dbeef7990fdfe088699e129bdacad12ab2f4"
+      "sha256": "384ba08df0212c6fe30c86e81747796416dc0008e8cec8f1172d743c11dca97d"
     },
     {
       "id": "preset-night-lights",
@@ -687,7 +687,7 @@
       "description": "Clean night shots: cool shadows, glowing lights, less noise.",
       "license": "CC0-1.0",
       "path": "presets/night-lights.xmp",
-      "sha256": "f28193d094cfeefde0a3091b5e0bb056cfc0f48472a28a457b0f105cb11ae4f0"
+      "sha256": "2fafbf38cd79c0b68289098a9e70269dba72111db8f8fa1e3be66eea649d2cb0"
     },
     {
       "id": "preset-noir",
@@ -698,7 +698,7 @@
       "description": "Deep blacks and bright highlights, a hard-boiled black and white.",
       "license": "CC0-1.0",
       "path": "presets/noir.xmp",
-      "sha256": "8cd532c6005e98007c93fa50478229e2a105dffa4db969a4cca69570876968fd"
+      "sha256": "c232cd5a6874f54ba483474a4bb88778663e92b028773bc1212bee15b469db5d"
     },
     {
       "id": "preset-oil-painting",
@@ -709,7 +709,7 @@
       "description": "Soft brush strokes that keep the edges, in rich colour.",
       "license": "CC0-1.0",
       "path": "presets/oil-painting.xmp",
-      "sha256": "f0bb04dd7b6951b15eb1e5a2e3aa3024f2590e442eae93ca5fc28c8779fc9ee0"
+      "sha256": "356827bcb751c4c3193d4d93cc54058f94bb6b130456f1fba7a8e7ad149e0c2c"
     },
     {
       "id": "preset-peach",
@@ -720,7 +720,7 @@
       "description": "Pastel warmth for portraits.",
       "license": "CC0-1.0",
       "path": "presets/peach.xmp",
-      "sha256": "1ee620510cd8714f945eac964f18b591d0ac54a269aaf6a9fe171babf418da0d"
+      "sha256": "298038ad67d24316c69b328c28f9c4174f18270bae155b2316c2ec2aaa53ef56"
     },
     {
       "id": "preset-pop-art",
@@ -731,7 +731,7 @@
       "description": "Loud posterised colour.",
       "license": "CC0-1.0",
       "path": "presets/pop-art.xmp",
-      "sha256": "bdb18e6a8628fd8da68b351da04508412fc768423dcb308e1415e30f53496359"
+      "sha256": "c426bd1f94053cf0365f35e5bd50231db7dd6658431438d6eaad3941a577718c"
     },
     {
       "id": "preset-poster",
@@ -742,7 +742,7 @@
       "description": "A few bold tones, like a screen print.",
       "license": "CC0-1.0",
       "path": "presets/poster.xmp",
-      "sha256": "9d1efe68388fe05db0cd5c59074346a827ec08e4e011b274ea6a9c45438541ef"
+      "sha256": "c0d42e8c911ed6efd912c694f80ba225507f58fb752ced2aea09ab5e028b1e5b"
     },
     {
       "id": "preset-soft-portrait",
@@ -753,7 +753,7 @@
       "description": "Flattering skin: softer texture, warm and bright.",
       "license": "CC0-1.0",
       "path": "presets/soft-portrait.xmp",
-      "sha256": "c0b03ec5dd4eacc63bb38e9a4e1e68722814fb73b436b6779b83f5fcf490dc89"
+      "sha256": "a307df16e020093494170d48f97ece3c5f2063a47eb3bf0f1ba5ebf5d32af72d"
     },
     {
       "id": "preset-spring-bloom",
@@ -764,7 +764,7 @@
       "description": "Fresh and airy: young greens brighter, blossoms pinker, soft light in the shadows.",
       "license": "CC0-1.0",
       "path": "presets/spring-bloom.xmp",
-      "sha256": "5ded543ac97fa0b5dab79ee433158a924617f018a5977d0e48fe7ba6d9c59530"
+      "sha256": "dc63369c3aa72004f3438b41e8972503f8e4f51ec6d4a67b37fee8fb1df12381"
     },
     {
       "id": "preset-stormy",
@@ -775,7 +775,7 @@
       "description": "Heavy skies and muted colour.",
       "license": "CC0-1.0",
       "path": "presets/stormy.xmp",
-      "sha256": "2a28a48e89ee2bcadabd358faf2c973650f4c0b0f4aee145c4651d40dd209b70"
+      "sha256": "5303403be77537df728da9700e4cacfbbbae2fea8572c6f2b74dba827b987af5"
     },
     {
       "id": "preset-summer-glow",
@@ -786,7 +786,7 @@
       "description": "Bright and warm: deep blue sky, clear water, golden light, a little more punch.",
       "license": "CC0-1.0",
       "path": "presets/summer-glow.xmp",
-      "sha256": "caf0658cc7106a2f1ce325266a6a764fcb8783591d740bb508c92e9dbfb47047"
+      "sha256": "27f6f9d75ccb9f1a950f2bbedb19e97eecf90dbc76d52e45037f1041e2ec1ec4"
     },
     {
       "id": "preset-sunset-duotone",
@@ -797,7 +797,7 @@
       "description": "Two inks, deep purple and gold, like a gig poster.",
       "license": "CC0-1.0",
       "path": "presets/sunset-duotone.xmp",
-      "sha256": "a4a430d5efbb08eea3832d0f878c89e296417444c777234ab3a0dea31ccebce3"
+      "sha256": "194ff25d31c79249a39ab250c72125edac8d46132c18093c3b793dc7ae01051a"
     },
     {
       "id": "preset-teal-orange",
@@ -808,7 +808,7 @@
       "description": "The classic cinematic split: teal shadows, warm skin.",
       "license": "CC0-1.0",
       "path": "presets/teal-orange.xmp",
-      "sha256": "16d8dbf8437b54a365cede7cdd02a5a887d61d500a42b4aeb4303e829b92a1b6"
+      "sha256": "0bcd215282485d0a3b75023f964af633556c3c8b3286d1b0901e1e33e64382d6"
     },
     {
       "id": "preset-toy-camera",
@@ -819,7 +819,7 @@
       "description": "A cheap plastic camera: strong colour and contrast, dark corners and a light leak.",
       "license": "CC0-1.0",
       "path": "presets/toy-camera.xmp",
-      "sha256": "19eeafa2f748bc9fbdbc1026d03fa9e19f0ee8102c6e48bce864b7359f4930e0"
+      "sha256": "8ef5df3ca16b6dd8e23df9b9223e4bb7f4f29709fe16ce100f033029000ee064"
     },
     {
       "id": "preset-vaporwave",
@@ -830,7 +830,7 @@
       "description": "Pink and cyan, soft and dreamy, straight from a retro screen.",
       "license": "CC0-1.0",
       "path": "presets/vaporwave.xmp",
-      "sha256": "f9412b154e9cab9368adef9956af44d5c972fa387bd8cd43b37011c4b57b0406"
+      "sha256": "de88fb65b0ba491dd1ee9140907e844be5f00c751bc4da02a7529f9bf936dc10"
     },
     {
       "id": "preset-vivid-travel",
@@ -841,7 +841,7 @@
       "description": "Punchy colour and clear skies for travel shots.",
       "license": "CC0-1.0",
       "path": "presets/vivid-travel.xmp",
-      "sha256": "4bfeac1a21110604c6f1df417545769dc582a337a035be42c586f8482c0acc84"
+      "sha256": "547c6dfcb894fd27e5f89b59654e0fa6f8ded83393faf9415027146a7b1d71fa"
     },
     {
       "id": "preset-warm-film",
@@ -852,7 +852,7 @@
       "description": "Warm negative-film feel: soft greens, creamy skin, fine grain.",
       "license": "CC0-1.0",
       "path": "presets/warm-film.xmp",
-      "sha256": "7f169b7dec805af22112e0507da55705fd2a5e221bbc06787cf315adc56da896"
+      "sha256": "dcffc44d0b7c19ab82220173f295ae0714995d701a18ecd7cbb72ae2f326a6a9"
     },
     {
       "id": "preset-winter-frost",
@@ -863,7 +863,7 @@
       "description": "Cold and crisp: icy blues, bright snow, warm colours quieted.",
       "license": "CC0-1.0",
       "path": "presets/winter-frost.xmp",
-      "sha256": "a0fb6fd521e124d87eee812ff124efabf765ce86c3621aaf9959275e32a1e638"
+      "sha256": "315c852c0b07c07049b7cbf4f76ae2a8fbf6158719bac673954a8248c2a42cda"
     },
     {
       "id": "interface-minimal",
@@ -873,11 +873,11 @@
       "description": "A one-column editor: open a photo, a few sliders, undo, save. A starting point for your own interface.",
       "license": "GPL-3.0-or-later",
       "path": "interfaces/minimal/interface.json",
-      "sha256": "9aaa14300ab5cbdb2889c72d7369d3bcbfa000b8ce42e78af31efe44e1a6abb5",
+      "sha256": "905d1c0ae77cc82ae8875195635fe958cc235d645ea0e9b53986b77144f78bcc",
       "files": {
-        "app.js": "65992503292c16b5a44fe81b1857b15726b6ab41b51de3a1162d31ef7433dcac",
-        "index.html": "b9d935f992806b106988a5974746b9be4ec8a8534e126add35a317c94712a6a4",
-        "style.css": "ac113fbd72173052f781b9500369701d2cfd0a15546f17d23fc662a601ad5ce0"
+        "app.js": "0207c29866f3965717e8fb24ac960a0d05accf34e02f9d423e841018a449f5b3",
+        "index.html": "6cd8de27fb9f91d54eded713eaaf8775773eb876e8b99e3001bfd554fa43a7f4",
+        "style.css": "8059d729fc521ffc6c39b01049643bf14459f68d25a34e8b64404ec1d7cbc178"
       }
     }
   ]
