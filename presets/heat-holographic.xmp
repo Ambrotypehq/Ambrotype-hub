@@ -1,0 +1,25 @@
+<?xpacket begin="﻿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="ambrotype">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    xmlns:amb="http://ns.ambrotype.org/develop/1.0/"
+     crs:HasSettings="True"
+     crs:PresetType="Normal"
+     crs:SupportsAmount="True"
+     crs:UUID="7DF49E84840657EAEB1743EAFFF8351D"
+     amb:Effects="[{&quot;plugin&quot;:&quot;heat-camera&quot;,&quot;params&quot;:{&quot;palette&quot;:&quot;Arctic&quot;,&quot;contrast&quot;:88,&quot;shift&quot;:3,&quot;cycles&quot;:1},&quot;amount&quot;:100,&quot;seed&quot;:1633733269}]">
+   <crs:Group>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Trippy</rdf:li>
+    </rdf:Alt>
+   </crs:Group>
+   <crs:Name>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">heat holographic</rdf:li>
+    </rdf:Alt>
+   </crs:Name>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
+<?xpacket end="w"?>
