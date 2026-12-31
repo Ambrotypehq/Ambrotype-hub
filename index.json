@@ -602,6 +602,17 @@
       "sha256": "d8cfd262832ac533fbc8cbb4140b766cfe236464004a8a413e3fc47c51514371"
     },
     {
+      "id": "preset-heat-holographic",
+      "kind": "preset",
+      "name": "heat holographic",
+      "group": "Trippy",
+      "author": "",
+      "description": "",
+      "license": "CC0-1.0",
+      "path": "presets/heat-holographic.xmp",
+      "sha256": "6a68e151ac3d8a15522c35dc6e8d9e5a6c2724ea7205e4db6eff58299f202abc"
+    },
+    {
       "id": "preset-hologram",
       "kind": "preset",
       "name": "Hologram",
