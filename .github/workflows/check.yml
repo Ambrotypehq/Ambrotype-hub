@@ -17,9 +17,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: hub
+      # The app as people have it: its `main` holds releases, `develop` the next one.
       - uses: actions/checkout@v4
         with:
           repository: shardpelt/Ambrotype
+          ref: main
           path: app
       - name: The app's system libraries
         timeout-minutes: 20

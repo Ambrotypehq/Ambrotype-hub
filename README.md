@@ -73,6 +73,7 @@ A custom interface replaces Ambrotype's whole window with someone's own HTML, CS
 
 ## For maintainers
 
+- **`main` is live.** The app reads it directly, so what lands there reaches people right away. Change it by pull request only, and merge when CI is green. On GitHub's new-file page that means "Create a new branch", not "Commit directly to the `main` branch". There is no `develop` here: items come out one by one, not in releases.
 - CI (`.github/workflows/check.yml`) fails when a file isn't valid JSON, is in the wrong folder, or `index.json` is out of date, when a plugin folder lacks its manifest, module or source, and when an interface lacks its `index.html` or `interface.json`, or holds a file that isn't a web file.
 - CI's second job builds the app and installs every item as the app does (`ambrotype --check-hub .`): checksums, each kind's own checks (a theme's colours, a layout's panels, a collage's cells, a border, a size profile, a preset), a plugin's manifest and module, an interface's files. Run it yourself before sending.
 - Before merging, try new items in the app.
